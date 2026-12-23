@@ -1,0 +1,44 @@
+[
+  {
+    "image": "00000211_006.png",
+    "patient_id": 211,
+    "ground_truth_labels": "Cardiomegaly|Edema|Effusion|Fibrosis|Infiltration",
+    "explained_disease": "Cardiomegaly",
+    "predicted_probability": 0.9927,
+    "substitution_note": null,
+    "files": {
+      "original": "artifacts/gradcam/00000211_006_Cardiomegaly_original.png",
+      "heatmap": "artifacts/gradcam/00000211_006_Cardiomegaly_heatmap.png",
+      "overlay": "artifacts/gradcam/00000211_006_Cardiomegaly_overlay.png",
+      "panel": "artifacts/gradcam/00000211_006_Cardiomegaly_panel.png"
+    }
+  },
+  {
+    "image": "00000211_035.png",
+    "patient_id": 211,
+    "ground_truth_labels": "Cardiomegaly|Effusion|Mass",
+    "explained_disease": "Effusion",
+    "predicted_probability": 0.9525,
+    "substitution_note": null,
+    "files": {
+      "original": "artifacts/gradcam/00000211_035_Effusion_original.png",
+      "heatmap": "artifacts/gradcam/00000211_035_Effusion_heatmap.png",
+      "overlay": "artifacts/gradcam/00000211_035_Effusion_overlay.png",
+      "panel": "artifacts/gradcam/00000211_035_Effusion_panel.png"
+    }
+  },
+  {
+    "image": "00000090_004.png",
+    "patient_id": 90,
+    "ground_truth_labels": "Atelectasis|Effusion",
+    "explained_disease": "Atelectasis",
+    "predicted_probability": 0.8866,
+    "substitution_note": null,
+    "files": {
+      "original": "artifacts/gradcam/00000090_004_Atelectasis_original.png",
+      "heatmap": "artifacts/gradcam/00000090_004_Atelectasis_heatmap.png",
+      "overlay": "artifacts/gradcam/00000090_004_Atelectasis_overlay.png",
+      "panel": "artifacts/gradcam/00000090_004_Atelectasis_panel.png"
+    }
+  }
+]

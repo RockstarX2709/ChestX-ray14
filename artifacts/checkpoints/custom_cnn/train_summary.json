@@ -1,0 +1,17 @@
+{
+  "arch": "custom_cnn",
+  "num_parameters": 2352046,
+  "device": "mps",
+  "epochs_completed": 8,
+  "best_epoch": 6,
+  "best_val_loss": 0.91192,
+  "best_val_macro_auc": 0.68624,
+  "training_duration_seconds": 480.48,
+  "checkpoint_path": "artifacts/checkpoints/custom_cnn/best.pt",
+  "finetune_config": {
+    "pretrained": false,
+    "warmup_epochs": 0,
+    "backbone_lr": 0.001,
+    "head_lr": 0.001
+  }
+}

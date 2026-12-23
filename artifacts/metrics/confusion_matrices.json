@@ -1,0 +1,524 @@
+{
+  "custom_cnn": {
+    "tuned": {
+      "Atelectasis": {
+        "tn": 690,
+        "fp": 50,
+        "fn": 70,
+        "tp": 6
+      },
+      "Cardiomegaly": {
+        "tn": 759,
+        "fp": 25,
+        "fn": 29,
+        "tp": 3
+      },
+      "Effusion": {
+        "tn": 443,
+        "fp": 292,
+        "fn": 14,
+        "tp": 67
+      },
+      "Infiltration": {
+        "tn": 414,
+        "fp": 257,
+        "fn": 67,
+        "tp": 78
+      },
+      "Mass": {
+        "tn": 716,
+        "fp": 75,
+        "fn": 21,
+        "tp": 4
+      },
+      "Nodule": {
+        "tn": 482,
+        "fp": 300,
+        "fn": 18,
+        "tp": 16
+      },
+      "Pneumonia": {
+        "tn": 721,
+        "fp": 84,
+        "fn": 9,
+        "tp": 2
+      },
+      "Pneumothorax": {
+        "tn": 779,
+        "fp": 7,
+        "fn": 27,
+        "tp": 3
+      },
+      "Consolidation": {
+        "tn": 669,
+        "fp": 115,
+        "fn": 16,
+        "tp": 16
+      },
+      "Edema": {
+        "tn": 750,
+        "fp": 52,
+        "fn": 12,
+        "tp": 2
+      },
+      "Emphysema": {
+        "tn": 779,
+        "fp": 17,
+        "fn": 20,
+        "tp": 0
+      },
+      "Fibrosis": {
+        "tn": 759,
+        "fp": 30,
+        "fn": 23,
+        "tp": 4
+      },
+      "Pleural_Thickening": {
+        "tn": 681,
+        "fp": 109,
+        "fn": 22,
+        "tp": 4
+      },
+      "Hernia": {
+        "tn": 801,
+        "fp": 11,
+        "fn": 4,
+        "tp": 0
+      }
+    },
+    "default_0.5": {
+      "Atelectasis": {
+        "tn": 496,
+        "fp": 244,
+        "fn": 37,
+        "tp": 39
+      },
+      "Cardiomegaly": {
+        "tn": 637,
+        "fp": 147,
+        "fn": 8,
+        "tp": 24
+      },
+      "Effusion": {
+        "tn": 480,
+        "fp": 255,
+        "fn": 20,
+        "tp": 61
+      },
+      "Infiltration": {
+        "tn": 441,
+        "fp": 230,
+        "fn": 73,
+        "tp": 72
+      },
+      "Mass": {
+        "tn": 743,
+        "fp": 48,
+        "fn": 23,
+        "tp": 2
+      },
+      "Nodule": {
+        "tn": 738,
+        "fp": 44,
+        "fn": 31,
+        "tp": 3
+      },
+      "Pneumonia": {
+        "tn": 805,
+        "fp": 0,
+        "fn": 11,
+        "tp": 0
+      },
+      "Pneumothorax": {
+        "tn": 596,
+        "fp": 190,
+        "fn": 14,
+        "tp": 16
+      },
+      "Consolidation": {
+        "tn": 650,
+        "fp": 134,
+        "fn": 14,
+        "tp": 18
+      },
+      "Edema": {
+        "tn": 745,
+        "fp": 57,
+        "fn": 12,
+        "tp": 2
+      },
+      "Emphysema": {
+        "tn": 792,
+        "fp": 4,
+        "fn": 20,
+        "tp": 0
+      },
+      "Fibrosis": {
+        "tn": 681,
+        "fp": 108,
+        "fn": 21,
+        "tp": 6
+      },
+      "Pleural_Thickening": {
+        "tn": 773,
+        "fp": 17,
+        "fn": 25,
+        "tp": 1
+      },
+      "Hernia": {
+        "tn": 812,
+        "fp": 0,
+        "fn": 4,
+        "tp": 0
+      }
+    }
+  },
+  "resnet50": {
+    "tuned": {
+      "Atelectasis": {
+        "tn": 662,
+        "fp": 78,
+        "fn": 58,
+        "tp": 18
+      },
+      "Cardiomegaly": {
+        "tn": 767,
+        "fp": 17,
+        "fn": 22,
+        "tp": 10
+      },
+      "Effusion": {
+        "tn": 653,
+        "fp": 82,
+        "fn": 46,
+        "tp": 35
+      },
+      "Infiltration": {
+        "tn": 452,
+        "fp": 219,
+        "fn": 74,
+        "tp": 71
+      },
+      "Mass": {
+        "tn": 648,
+        "fp": 143,
+        "fn": 23,
+        "tp": 2
+      },
+      "Nodule": {
+        "tn": 741,
+        "fp": 41,
+        "fn": 33,
+        "tp": 1
+      },
+      "Pneumonia": {
+        "tn": 536,
+        "fp": 269,
+        "fn": 3,
+        "tp": 8
+      },
+      "Pneumothorax": {
+        "tn": 687,
+        "fp": 99,
+        "fn": 12,
+        "tp": 18
+      },
+      "Consolidation": {
+        "tn": 540,
+        "fp": 244,
+        "fn": 7,
+        "tp": 25
+      },
+      "Edema": {
+        "tn": 776,
+        "fp": 26,
+        "fn": 14,
+        "tp": 0
+      },
+      "Emphysema": {
+        "tn": 750,
+        "fp": 46,
+        "fn": 17,
+        "tp": 3
+      },
+      "Fibrosis": {
+        "tn": 773,
+        "fp": 16,
+        "fn": 24,
+        "tp": 3
+      },
+      "Pleural_Thickening": {
+        "tn": 660,
+        "fp": 130,
+        "fn": 19,
+        "tp": 7
+      },
+      "Hernia": {
+        "tn": 761,
+        "fp": 51,
+        "fn": 4,
+        "tp": 0
+      }
+    },
+    "default_0.5": {
+      "Atelectasis": {
+        "tn": 625,
+        "fp": 115,
+        "fn": 51,
+        "tp": 25
+      },
+      "Cardiomegaly": {
+        "tn": 719,
+        "fp": 65,
+        "fn": 13,
+        "tp": 19
+      },
+      "Effusion": {
+        "tn": 590,
+        "fp": 145,
+        "fn": 34,
+        "tp": 47
+      },
+      "Infiltration": {
+        "tn": 337,
+        "fp": 334,
+        "fn": 42,
+        "tp": 103
+      },
+      "Mass": {
+        "tn": 595,
+        "fp": 196,
+        "fn": 20,
+        "tp": 5
+      },
+      "Nodule": {
+        "tn": 700,
+        "fp": 82,
+        "fn": 33,
+        "tp": 1
+      },
+      "Pneumonia": {
+        "tn": 801,
+        "fp": 4,
+        "fn": 11,
+        "tp": 0
+      },
+      "Pneumothorax": {
+        "tn": 645,
+        "fp": 141,
+        "fn": 10,
+        "tp": 20
+      },
+      "Consolidation": {
+        "tn": 697,
+        "fp": 87,
+        "fn": 17,
+        "tp": 15
+      },
+      "Edema": {
+        "tn": 775,
+        "fp": 27,
+        "fn": 14,
+        "tp": 0
+      },
+      "Emphysema": {
+        "tn": 752,
+        "fp": 44,
+        "fn": 17,
+        "tp": 3
+      },
+      "Fibrosis": {
+        "tn": 651,
+        "fp": 138,
+        "fn": 16,
+        "tp": 11
+      },
+      "Pleural_Thickening": {
+        "tn": 725,
+        "fp": 65,
+        "fn": 23,
+        "tp": 3
+      },
+      "Hernia": {
+        "tn": 810,
+        "fp": 2,
+        "fn": 4,
+        "tp": 0
+      }
+    }
+  },
+  "densenet121": {
+    "tuned": {
+      "Atelectasis": {
+        "tn": 581,
+        "fp": 159,
+        "fn": 37,
+        "tp": 39
+      },
+      "Cardiomegaly": {
+        "tn": 741,
+        "fp": 43,
+        "fn": 7,
+        "tp": 25
+      },
+      "Effusion": {
+        "tn": 684,
+        "fp": 51,
+        "fn": 52,
+        "tp": 29
+      },
+      "Infiltration": {
+        "tn": 513,
+        "fp": 158,
+        "fn": 83,
+        "tp": 62
+      },
+      "Mass": {
+        "tn": 775,
+        "fp": 16,
+        "fn": 24,
+        "tp": 1
+      },
+      "Nodule": {
+        "tn": 689,
+        "fp": 93,
+        "fn": 25,
+        "tp": 9
+      },
+      "Pneumonia": {
+        "tn": 550,
+        "fp": 255,
+        "fn": 5,
+        "tp": 6
+      },
+      "Pneumothorax": {
+        "tn": 760,
+        "fp": 26,
+        "fn": 26,
+        "tp": 4
+      },
+      "Consolidation": {
+        "tn": 651,
+        "fp": 133,
+        "fn": 13,
+        "tp": 19
+      },
+      "Edema": {
+        "tn": 744,
+        "fp": 58,
+        "fn": 9,
+        "tp": 5
+      },
+      "Emphysema": {
+        "tn": 796,
+        "fp": 0,
+        "fn": 20,
+        "tp": 0
+      },
+      "Fibrosis": {
+        "tn": 767,
+        "fp": 22,
+        "fn": 21,
+        "tp": 6
+      },
+      "Pleural_Thickening": {
+        "tn": 777,
+        "fp": 13,
+        "fn": 25,
+        "tp": 1
+      },
+      "Hernia": {
+        "tn": 794,
+        "fp": 18,
+        "fn": 4,
+        "tp": 0
+      }
+    },
+    "default_0.5": {
+      "Atelectasis": {
+        "tn": 476,
+        "fp": 264,
+        "fn": 27,
+        "tp": 49
+      },
+      "Cardiomegaly": {
+        "tn": 720,
+        "fp": 64,
+        "fn": 5,
+        "tp": 27
+      },
+      "Effusion": {
+        "tn": 583,
+        "fp": 152,
+        "fn": 22,
+        "tp": 59
+      },
+      "Infiltration": {
+        "tn": 373,
+        "fp": 298,
+        "fn": 50,
+        "tp": 95
+      },
+      "Mass": {
+        "tn": 737,
+        "fp": 54,
+        "fn": 23,
+        "tp": 2
+      },
+      "Nodule": {
+        "tn": 611,
+        "fp": 171,
+        "fn": 22,
+        "tp": 12
+      },
+      "Pneumonia": {
+        "tn": 716,
+        "fp": 89,
+        "fn": 6,
+        "tp": 5
+      },
+      "Pneumothorax": {
+        "tn": 738,
+        "fp": 48,
+        "fn": 21,
+        "tp": 9
+      },
+      "Consolidation": {
+        "tn": 674,
+        "fp": 110,
+        "fn": 15,
+        "tp": 17
+      },
+      "Edema": {
+        "tn": 782,
+        "fp": 20,
+        "fn": 10,
+        "tp": 4
+      },
+      "Emphysema": {
+        "tn": 779,
+        "fp": 17,
+        "fn": 19,
+        "tp": 1
+      },
+      "Fibrosis": {
+        "tn": 744,
+        "fp": 45,
+        "fn": 18,
+        "tp": 9
+      },
+      "Pleural_Thickening": {
+        "tn": 568,
+        "fp": 222,
+        "fn": 7,
+        "tp": 19
+      },
+      "Hernia": {
+        "tn": 809,
+        "fp": 3,
+        "fn": 4,
+        "tp": 0
+      }
+    }
+  }
+}

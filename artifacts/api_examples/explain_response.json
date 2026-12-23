@@ -1,0 +1,155 @@
+{
+  "predictions": [
+    {
+      "disease": "Mass",
+      "confidence": 0.8679,
+      "threshold": 0.5993,
+      "predicted_positive": true
+    },
+    {
+      "disease": "Cardiomegaly",
+      "confidence": 0.8654,
+      "threshold": 0.828,
+      "predicted_positive": true
+    },
+    {
+      "disease": "Atelectasis",
+      "confidence": 0.6556,
+      "threshold": 0.581,
+      "predicted_positive": true
+    },
+    {
+      "disease": "Effusion",
+      "confidence": 0.6535,
+      "threshold": 0.6465,
+      "predicted_positive": true
+    },
+    {
+      "disease": "Pleural_Thickening",
+      "confidence": 0.5704,
+      "threshold": 0.4128,
+      "predicted_positive": true
+    },
+    {
+      "disease": "Pneumothorax",
+      "confidence": 0.5164,
+      "threshold": 0.5832,
+      "predicted_positive": false
+    },
+    {
+      "disease": "Nodule",
+      "confidence": 0.4548,
+      "threshold": 0.5882,
+      "predicted_positive": false
+    },
+    {
+      "disease": "Infiltration",
+      "confidence": 0.4353,
+      "threshold": 0.5963,
+      "predicted_positive": false
+    },
+    {
+      "disease": "Emphysema",
+      "confidence": 0.3304,
+      "threshold": 0.4924,
+      "predicted_positive": false
+    },
+    {
+      "disease": "Fibrosis",
+      "confidence": 0.227,
+      "threshold": 0.7972,
+      "predicted_positive": false
+    },
+    {
+      "disease": "Hernia",
+      "confidence": 0.1601,
+      "threshold": 0.0701,
+      "predicted_positive": true
+    },
+    {
+      "disease": "Consolidation",
+      "confidence": 0.1316,
+      "threshold": 0.1884,
+      "predicted_positive": false
+    },
+    {
+      "disease": "Pneumonia",
+      "confidence": 0.0086,
+      "threshold": 0.05,
+      "predicted_positive": false
+    },
+    {
+      "disease": "Edema",
+      "confidence": 0.0036,
+      "threshold": 0.5208,
+      "predicted_positive": false
+    }
+  ],
+  "probabilities": {
+    "Atelectasis": 0.6556,
+    "Cardiomegaly": 0.8654,
+    "Effusion": 0.6535,
+    "Infiltration": 0.4353,
+    "Mass": 0.8679,
+    "Nodule": 0.4548,
+    "Pneumonia": 0.0086,
+    "Pneumothorax": 0.5164,
+    "Consolidation": 0.1316,
+    "Edema": 0.0036,
+    "Emphysema": 0.3304,
+    "Fibrosis": 0.227,
+    "Pleural_Thickening": 0.5704,
+    "Hernia": 0.1601
+  },
+  "positive_findings": [
+    {
+      "label": "Mass",
+      "probability": 0.8679,
+      "threshold": 0.5993
+    },
+    {
+      "label": "Cardiomegaly",
+      "probability": 0.8654,
+      "threshold": 0.828
+    },
+    {
+      "label": "Atelectasis",
+      "probability": 0.6556,
+      "threshold": 0.581
+    },
+    {
+      "label": "Effusion",
+      "probability": 0.6535,
+      "threshold": 0.6465
+    },
+    {
+      "label": "Pleural_Thickening",
+      "probability": 0.5704,
+      "threshold": 0.4128
+    },
+    {
+      "label": "Hernia",
+      "probability": 0.1601,
+      "threshold": 0.0701
+    }
+  ],
+  "predicted_labels": [
+    "Mass",
+    "Cardiomegaly",
+    "Atelectasis",
+    "Effusion",
+    "Pleural_Thickening",
+    "Hernia"
+  ],
+  "no_finding": false,
+  "disclaimer": "This project is developed for educational and research purposes only. It is not clinically validated and must not be used for medical diagnosis or treatment decisions.",
+  "explanations": [
+    {
+      "label": "Cardiomegaly",
+      "probability": 0.8654,
+      "threshold": 0.828,
+      "predicted_positive": true,
+      "heatmap_png_base64": "<base64 PNG, 98016 chars; saved to explain_Cardiomegaly.png>"
+    }
+  ]
+}
