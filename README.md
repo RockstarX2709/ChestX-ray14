@@ -6,6 +6,54 @@ An end-to-end, reproducible medical imaging system for **14-class multi-label th
 
 ---
 
+## Quick Start: How to Open & Run
+
+### 1. Clone & Set Up Python Environment (Python 3.11 / 3.12)
+
+```bash
+git clone https://github.com/RockstarX2709/ChestX-ray14.git
+cd ChestX-ray14
+
+# macOS / Linux (use python3.12 or python3.11)
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
+
+> **Windows (PowerShell):** Replace `source .venv/bin/activate` with `.venv\Scripts\Activate.ps1`.
+> **Tip:** Always invoke tools via `python -m ...` inside the activated `.venv` so your shell doesn't fall back to a different global Python installation.
+
+### 2. Open the Web App & Swagger UI
+
+> **Note on Checkpoints:** Large model weights (`artifacts/checkpoints/*/best.pt`) and raw images (`data/raw/`) are excluded via `.gitignore`. Before running predictions, either download the dataset & run training (Sections 4 & 12) or place a trained checkpoint at `artifacts/checkpoints/resnet50/best.pt` (or `densenet121/best.pt`).
+
+```bash
+# Start the FastAPI server from the activated .venv
+python -m uvicorn api.main:app --host 127.0.0.1 --port 8000
+```
+
+Then open in your browser:
+* **Interactive Web UI:** http://127.0.0.1:8000/ (upload a chest X-ray PNG/JPG, adjust Grad-CAM opacity, inspect all 14 probabilities, and view per-disease heatmaps)
+* **Swagger API Docs:** http://127.0.0.1:8000/docs
+
+To launch with **DenseNet121** (highest benchmark ROC-AUC) instead of ResNet50:
+```bash
+# macOS / Linux
+MODEL_PATH=artifacts/checkpoints/densenet121/best.pt python -m uvicorn api.main:app --host 127.0.0.1 --port 8000
+```
+
+### 3. Open the EDA Notebook, Plots & Tests
+
+* **EDA Notebook:** Open [`notebooks/exploratory_analysis.ipynb`](notebooks/exploratory_analysis.ipynb) in VS Code, Cursor, Antigravity, or JupyterLab (all cells are pre-executed with outputs).
+* **Plots & Grad-CAM Panels:** View generated figures in [`artifacts/plots/`](artifacts/plots/) and [`artifacts/gradcam/`](artifacts/gradcam/).
+* **Run Automated Tests:**
+  ```bash
+  python -m pytest -v tests/
+  ```
+
+---
+
 ## 1. Project Overview
 
 Chest radiography is the most frequently performed diagnostic imaging examination worldwide, yet interpreting frontal chest X-rays across overlapping thoracic abnormalities is challenging and subject to inter-observer variability. This project implements a complete, experimentally verified deep learning pipeline covering:
@@ -292,8 +340,14 @@ python -m src.explainability.gradcam --checkpoint artifacts/checkpoints/resnet50
 
 Launch the service locally (defaults to `artifacts/checkpoints/resnet50/best.pt`, or swap to `densenet121/best.pt`):
 
+```bash
+# macOS / Linux
+MODEL_PATH="artifacts/checkpoints/resnet50/best.pt" python -m uvicorn api.main:app --host 127.0.0.1 --port 8000
+```
+
 ```powershell
-$env:MODEL_PATH="artifacts/checkpoints/resnet50/best.pt"; uvicorn api.main:app --host 127.0.0.1 --port 8000
+# Windows (PowerShell)
+$env:MODEL_PATH="artifacts/checkpoints/resnet50/best.pt"; python -m uvicorn api.main:app --host 127.0.0.1 --port 8000
 ```
 
 - **Interactive Web Frontend:** http://127.0.0.1:8000/ (upload X-ray, adjust Grad-CAM opacity `alpha`, inspect all 14 probabilities and click any condition to inspect its Grad-CAM overlay)
